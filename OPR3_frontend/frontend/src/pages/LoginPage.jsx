@@ -2,7 +2,6 @@ import { useState } from "react";
 import { login } from "../api/authApi";
 import { Link, useNavigate } from "react-router-dom";
 import { toCzMessage } from "../utils/errorsCZ";
-import Layout from "../components/Layout";
 
 export default function LoginPage() {
     const nav = useNavigate();

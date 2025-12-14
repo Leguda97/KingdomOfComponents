@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { getProducts, createProduct } from "../api/productsApi";
 import { toCzMessage } from "../utils/errorsCZ";
-import Layout from "../components/Layout";
 
 export default function ProductsPage() {
     const [items, setItems] = useState([]);

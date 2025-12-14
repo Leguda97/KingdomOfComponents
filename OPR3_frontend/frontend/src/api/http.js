@@ -7,7 +7,6 @@ const http = axios.create({
     },
 });
 
-// ===== Request: přidá Bearer token automaticky =====
 http.interceptors.request.use(
     (config) => {
         const token = localStorage.getItem("token");

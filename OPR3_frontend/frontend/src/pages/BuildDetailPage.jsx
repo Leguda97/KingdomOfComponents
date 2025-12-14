@@ -11,7 +11,6 @@ import {
 import { getProducts } from "../api/productsApi";
 import { money } from "../utils/format";
 import { toCzMessage } from "../utils/errorsCZ";
-import Layout from "../components/Layout";
 
 function Alert({ type = "danger", children }) {
     if (!children) return null;
@@ -63,7 +62,6 @@ export default function BuildDetailPage() {
 
     useEffect(() => {
         load();
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [buildId]);
 
     const totalPrice = useMemo(() => {
@@ -137,7 +135,6 @@ export default function BuildDetailPage() {
             const res = await checkoutBuild(buildId);
             const order = res.data;
             setCheckoutInfo(`Order #${order?.id} created.`);
-            // můžeš rovnou přesměrovat:
             nav(`/orders/${order.id}`);
         } catch (e) {
             setErr(toCzMessage(e?.response?.data?.message) || "Nastala chyba.");

@@ -13,6 +13,5 @@ export function toCzMessage(msg) {
     if (m.includes("username already exists")) return "Uživatelské jméno je již obsazeno.";
     if (m.includes("email already exists")) return "E-mail je již použitý.";
 
-    // fallback: původní message (aspoň něco)
     return msg;
 }

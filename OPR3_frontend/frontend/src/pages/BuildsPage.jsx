@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { createBuild, getBuilds } from "../api/buildsApi";
 import { useNavigate } from "react-router-dom";
 import { toCzMessage } from "../utils/errorsCZ";
-import Layout from "../components/Layout";
 
 export default function BuildsPage() {
     const [name, setName] = useState("");

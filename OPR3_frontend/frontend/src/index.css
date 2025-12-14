@@ -1,6 +1,3 @@
-/* frontend/src/index.css */
-
-/* Reset + Bootstrap-friendly base */
 *,
 *::before,
 *::after {
@@ -13,18 +10,16 @@ html, body, #root {
 
 body {
   margin: 0;
-  background: #f5f7fb;          /* jemné pozadí */
+  background: #f5f7fb;
   color: #212529;
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
 }
 
-/* Root už NESMÍ být flex-centrovaný (to je ten problém z Vite template) */
 #root {
   min-height: 100%;
   display: block;
 }
 
-/* Malé zjemnění vzhledu Bootstrap komponent */
 .card {
   border-radius: 14px;
 }

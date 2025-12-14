@@ -4,7 +4,6 @@ import { getOrder, getOrderAdmin, updateOrderStatusAdmin } from "../api/ordersAp
 import StatusBadge from "../components/StatusBadge";
 import { money, dt } from "../utils/format";
 import { toCzMessage } from "../utils/errorsCZ";
-import Layout from "../components/Layout";
 
 export default function OrderDetailPage() {
     const { id } = useParams();
@@ -30,7 +29,6 @@ export default function OrderDetailPage() {
                 setErr(toCzMessage(e?.response?.data?.message) || "Nastala chyba.");
             }
         })();
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [orderId, role]);
 
     const changeStatus = async (status) => {
